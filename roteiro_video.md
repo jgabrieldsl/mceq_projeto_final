@@ -24,7 +24,7 @@
 ### BLOCO 1: Problema, Pergunta e Hipóteses (0:00 – 1:15) — *João Gabriel*
 - **Na tela:** Slide ou topo do artigo mostrando Título, Autores e Seção 1 (Introdução) + Protocolo de 1 página.
 - **Fala sugerida (João Gabriel):**
-  > "Olá professores Wemerson e Leonardo, meu nome é **João Gabriel da Silva Leite**, e junto com o **Yuri Cardoso Balieiro** e o **Pedro de Mello Porto Daou** vou apresentar nosso projeto final sobre o envio de notificações push e a frequência diária de abertura de aplicativos móveis.
+  > "Olá professor Leonardo, meu nome é **João Gabriel da Silva Leite**, e junto com o **Yuri Cardoso Balieiro** e o **Pedro de Mello Porto Daou** vou apresentar nosso projeto final sobre o envio de notificações push e a frequência diária de abertura de aplicativos móveis.
   >
   > Na Semana 4, nossa Ficha de Hipótese partiu do problema prático de alertas push de PIX recebido em aplicativos bancários. Na revisão da literatura da Semana 5, analisamos as revisões sistemáticas de Wohllebe (2020), Philip e Hidayaturrahman (2024) e Mehrotra e Musolesi (2020), que apontaram duas grandes lacunas: a maioria dos estudos usa questionários subjetivos em vez de telemetria real de abertura do app, e faltam comparações controladas entre regimes de envio.
   >
@@ -52,7 +52,7 @@
 ### BLOCO 2 (Parte B): Limpeza, Desenho em Blocos e Teste (2:45 – 4:15) — *Yuri Cardoso Balieiro*
 - **Na tela:** Script `analise.py` e Tabela 1 do artigo.
 - **Fala sugerida (Yuri):**
-  > "Olá professores, meu nome é **Yuri Cardoso Balieiro**. Vou detalhar nossa limpeza reprodutível, o desenho experimental e o resultado principal.
+  > "Olá professor, meu nome é **Yuri Cardoso Balieiro**. Vou detalhar nossa limpeza reprodutível, o desenho experimental e o resultado principal.
   >
   > No nosso script `analise.py`, carregamos o arquivo bruto `notif_data_final.dta` sem nenhuma edição manual. Primeiro, removemos **3 janelas** (0,007% da base) marcadas no dicionário de variáveis dos autores com o código `-666`, que indica erro de gravação de timestamp.
   >
@@ -80,7 +80,7 @@
 ### BLOCO 4: Análises Exploratórias e Ameaças à Validade (6:00 – 7:30) — *Pedro de Mello Porto Daou*
 - **Na tela:** Slide 8 (`Análises Exploratórias` e `Ameaças à Validade`).
 - **Fala sugerida (Pedro):**
-  > "Olá professores, meu nome é **Pedro de Mello Porto Daou**. Vou apresentar nossas análises exploratórias, as ameaças à validade e a conclusão.
+  > "Olá professor, meu nome é **Pedro de Mello Porto Daou**. Vou apresentar nossas análises exploratórias, as ameaças à validade e a conclusão.
   >
   > Seguindo as regras de integridade científica contra *p-hacking* e *HARKing*, separamos na Seção 4.2 três análises que não faziam parte da hipótese primária do protocolo:
   > 1. Primeiro, avaliamos o **contraste binário** (Completa 4 vs. Parcial 1–3) nos **$n = 194$ blocos pareados**, confirmando ganho médio de **$+1,11$ aberturas/dia** ($t = 24,44$; $p = 2,80 \times 10^{-61}$; $d_z = 1,75$; permutação com semente `2026`: $p < 0,0001$), e também no nível usuário-dia via Welch ($t = 40,17$; $A = 0,75$).

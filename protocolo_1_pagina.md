@@ -1,7 +1,7 @@
 # Protocolo do Projeto Final (Máx. 1 Página)
 
 **Disciplina:** MCEQ 12576 – Métodos de Computação Experimental e Quantitativa (PUC-Campinas – 2º Semestre de 2026)  
-**Docentes:** Prof. Dr. Wemerson D. Parreira e Prof. Dr. Leonardo N. Ferreira
+**Docente:** Prof. Dr. Leonardo N. Ferreira
 
 | Campo do Protocolo | Definição Prévia da Equipe (Registro Antes da Análise) |
 | :--- | :--- |

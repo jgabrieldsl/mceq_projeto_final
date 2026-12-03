@@ -2,7 +2,7 @@
 
 Repositório oficial de reprodutibilidade da equipe para o Projeto Final da disciplina **12576 – Métodos de Computação Experimental e Quantitativa** (PUC-Campinas – Escola Politécnica – Engenharia de Software, 2º Semestre de 2026).
 
-**Docentes:** Prof. Dr. Wemerson D. Parreira e Prof. Dr. Leonardo N. Ferreira
+**Docente:** Prof. Dr. Leonardo N. Ferreira
 
 ## Integrantes da Equipe
 - **João Gabriel da Silva Leite** (RA: 24787392) – `joao.gsl@puccampinas.edu.br`
